@@ -2,7 +2,7 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 ***
-### Week of Feb 28, 2016
+### Week of Mar 28, 2016
 The whole team is doing user research this week! 
 
 ##### Background

@@ -2,6 +2,12 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 ***
+### Week of Apr 04, 2016
+
+This week, the team is together in Portland to review the data we got from the user interviews, chew on it and plan our next steps. 
+
+Sam published a [short blog post](http://www.sam-i-am.com/blog/2016/04/smarthome-user-research.html) about the research/interview experience, coming at this as a developer
+
 ### Week of Mar 28, 2016
 The whole team is doing user research this week! 
 

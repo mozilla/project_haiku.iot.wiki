@@ -8,6 +8,13 @@ This week, the team is together in Portland to review the data we got from the u
 
 Sam published a [short blog post](http://www.sam-i-am.com/blog/2016/04/smarthome-user-research.html) about the research/interview experience, coming at this as a developer
 
+#### Technical Exploration
+* Neopixels ([ring](https://www.adafruit.com/product/1643) and [60pcs strip](https://www.adafruit.com/products/1138)) on the ESP8266
+* Triggering actions with [proximity sensor](https://www.adafruit.com/products/466) on ESP8266
+* Troubleshooting cloud-based MQTT messaging on [io.adafruit](http://io.adafruit.com/)
+
+***
+
 ### Week of Mar 28, 2016
 The whole team is doing user research this week! 
 
@@ -26,4 +33,17 @@ Our hypothesis is that Babysitting Age and Independent Elderly desire different 
 
 ##### Next Steps
 We're meeting in Portland next week (week of Apr 4) to analyze the research and plan our next 2-week sprint based on the research outcomes. We'll post links to our research findings next week as well.
+
+#### Technical Exploration
+* Continue updating Inventory list of household items, their behaviours and our interactions with them
+* Tried out MQTT services and SDKs from [AWS](https://aws.amazon.com/iot/) and [Adafruit](https://io.adafruit.com/)
+
 ***
+
+### Week of Mar 14, 2016
+
+#### Technical Exploration
+* Arduino IDE to program ESP8266s (WiFi) and RFDunio (over Bluetooth)
+* Apache Cordova and Android SDK: Used [Bluetooth Low Energy (BLE) Central plugin](https://github.com/don/cordova-plugin-ble-central) inside a sample Apache Cordov Android app to discover nearby bluetooth devices 
+* RFD77801 - [Simblee](https://www.simblee.com/) [Starter Kit](https://github.com/RFduino/RFduino), uses Simblee development environment. Not all code is open source, provides interface to easily create and control RFDuino using mobile apps
+

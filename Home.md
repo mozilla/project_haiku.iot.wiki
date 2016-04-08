@@ -12,6 +12,7 @@ Sam published a [short blog post](http://www.sam-i-am.com/blog/2016/04/smarthome
 * Neopixels ([ring](https://www.adafruit.com/product/1643) and [60pcs strip](https://www.adafruit.com/products/1138)) on the ESP8266
 * Triggering actions with [proximity sensor](https://www.adafruit.com/products/466) on ESP8266
 * Troubleshooting cloud-based MQTT messaging on [io.adafruit](http://io.adafruit.com/)
+* Started thinking about options and necessary research for [inputs and outputs](https://gist.github.com/sfoster/9b4d047bf4c300d376b2d965fd2638be)
 
 ***
 

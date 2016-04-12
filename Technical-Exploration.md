@@ -40,7 +40,7 @@ Demo Videos
 Power Supply:
 For above example sketches, we used USB as power source to supply 3.3 - 5V in to the board. Alternatively, you can solder a variety of connectors into the VIN position to run the board on some other power supply. For example, you could solder a 2-pin JST connector and mate the board with a 2xAA Battery Holder to power your project.
 
-A NeoPixel 60 LEDS strip draws ~0.68A when turned on and ~ 0.7A when turned off. A NeoPixel ring draws ~0.33A when on and ~0.7 A when turned off. The power LED on ESP8266 will normally pull about 7mA which can be saved by disabling the power LED using PWR-LED jumper. A pair of jumpers on the back of the board can be used to help reduce the Thing’s power consumption and brings it down to microAmp in sleep mode.
+A NeoPixel 60 LEDS strip draws ~0.68A when turned on and ~ 0.07A when turned off. A NeoPixel ring draws ~0.33A when on and ~0.07 A when turned off. The power LED on ESP8266 will normally pull about 7mA which can be saved by disabling the power LED using PWR-LED jumper. A pair of jumpers on the back of the board can be used to help reduce the Thing’s power consumption and brings it down to microAmp in sleep mode.
 
 Power Supply and Range is the biggest factor for the integrated product to be successfully and reliably  used for a longer period of time.
 

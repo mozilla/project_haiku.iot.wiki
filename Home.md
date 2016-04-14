@@ -27,7 +27,7 @@ We'll be talking to 10-20 people in two audiences. Both audiences are currently 
 * Babysitting Age (12-15 years old)
 * Independent Elderly (people who are aging in place)
 
-We recruited people from our friends/family networks. One team member also used [Craigslist](https://docs.google.com/document/d/1EdJbor2QZfFhSG2QKa_7EKnpYztiq726HAl6Ch2YZUc/edit?usp=sharing) to recruit people. Another team member used [NextDoor] (http://www.nextdoor.com) to recruit people from her neighborhood.
+We recruited people from our friends/family networks. One team member also used [Craigslist](https://docs.google.com/document/d/1EdJbor2QZfFhSG2QKa_7EKnpYztiq726HAl6Ch2YZUc/edit?usp=sharing) to recruit people. Another team member used [NextDoor] (https://docs.google.com/document/d/1L9W_CvzvNDEFelNLoLMB7lC4Paxk1zLF6PpAIZFrQIQ) to recruit people from her neighborhood.
 
 ##### Hypothesis
 Our hypothesis is that Babysitting Age and Independent Elderly desire different products than their caregivers, because the needs of the audience and the caregiver are not the same. To uncover the needs of these 2 audiences, we'll be using these [two Interview Guides] (https://drive.google.com/folderview?id=0By5ZvBZQRgjRVjFuTHNTOXBEVUU&usp=drive_web&tid=0ByeF_fkExK_BQXhqUUtXdFExQWM). 

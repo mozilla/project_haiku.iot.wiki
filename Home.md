@@ -3,7 +3,7 @@
 This page is a chronological history of our progress. We'll create more pages as we need them.
 ***
 ### Week of Apr 12, 2016
-This week we continue with some activities/exercises to go deeper into research findings and help us in future Researches
+This week we're continuing with some activities/exercises to go deeper into our research findings and help us focus our next set of research. We checked-in with the innovation board on Friday and [shared our progress](https://docs.google.com/presentation/d/1HlcRGTyI6YxsWgql94GhZqE242Bwbfj1e8EzLMM6Bgg).
 
 #### Technical Exploration
 * Started exploring connecting two [Arduino Uno](https://www.adafruit.com/products/50) as master and slave over Bluetooth using [Blue-fruit LE Shield](https://www.adafruit.com/product/2746)

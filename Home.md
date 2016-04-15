@@ -7,9 +7,7 @@ This week we're continuing with some activities/exercises to go deeper into our 
 
 #### Technical Exploration
 * Started exploring connecting two [Arduino Uno](https://www.adafruit.com/products/50) as master and slave over Bluetooth using [Blue-fruit LE Shield](https://www.adafruit.com/product/2746)
-
 * Looked briefly at [COAP] (http://coap.technology/) as Machine to Machine IOT application protocol. There are few Arduino implementations out there, like [microcoap](https://github.com/1248/microcoap).
-
 * ESP8266 initial tech exploration findings updated on [Wiki](https://github.com/mozilla/smarthome.iot/wiki/Technical-Exploration).
 
 ***

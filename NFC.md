@@ -6,6 +6,10 @@ Adafruit's breakout-board for the PN532 provides breadboard-friendly layout for 
 
 We're interested in NFC specifically to explore use cases that promote the physicality and spatial. Maybe we have tokens that can be bumped or placed on a smart surface to assign tasks, set reminders, configure or create relationships between objects. The goal of the exploration is to better understand the opportunities and the important parameters involved: range, power requirements, working with stacked or overlapping tags. And to start to understand how complexity might grow with multiple functions on one device.
 
+## Demos
+* [NFC + Arduino](https://www.youtube.com/watch?v=GQGm6bZe1D0) Writing a URI to Ultralite NFC tag using an Arduino, following Adafruit's wiring guide and example code 
+* [NFC + ESP8266](https://youtu.be/iv6C6X9rTFs) Writing a URI to Ultralite NFC tag using a ESP8266.
+
 ## NFC Antenna and Range
 
 There are limitations on how small a *controller* device can be due to the physics involved:

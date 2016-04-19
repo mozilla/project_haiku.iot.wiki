@@ -2,6 +2,13 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of Apr 18, 2016
+
+This week the UX+Product work week is going on in Portland, so our work to document the user research findings  is on hold.
+
+#### Technical Exploration
+* Ongoing NFC exploration, using both Arduino and the ESP8266. See [this short demo video](https://www.youtube.com/watch?v=iv6C6X9rTFs) Details will be posted in the [[NFC]] page. 
+
 ***
 ### Week of Apr 12, 2016
 This week we're continuing with some activities/exercises to go deeper into our research findings and help us focus our next set of research. We checked-in with the innovation board on Friday and [shared our progress](https://docs.google.com/presentation/d/1HlcRGTyI6YxsWgql94GhZqE242Bwbfj1e8EzLMM6Bgg).

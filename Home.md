@@ -4,7 +4,16 @@ This page is a chronological history of our progress. We'll create more pages as
 
 ### Week of Apr 18, 2016
 
-This week the UX+Product work week is going on in Portland, so our work to document the user research findings  is on hold.
+This week the UX+Product teams met in Portland to meet each other, learn new things, and refine the hypothesis of each train. *Note: because we were in Portland, we put our work to document the user research findings on hold until next week.*
+
+#### Updating Our Hypothesis
+In Portland the team's goal was for each train to target a specific audience with a specific hypothesis that we would work towards proving/disproving in the next 2 months. This required some trains to commit to smaller audience segment than they were initially considering (win!). And required some trains to narrow the scope of their value proposition and/or technology explorations (win!).
+
+Working with other product managers, [we developed this hypothesis](https://docs.google.com/document/d/1v1PRYC6IbkbMk_QroFYhu9DgfvxmmvdbBNOFAeM5oyQ/edit#heading=h.7roonbxdvig) for the SmartHome project.
+
+Our new hypothesis is based on our recent user research study. In the study we observed a need/desire for passive, background communication, e.g., two people connecting via Skype while they were doing something else like homework. This theme resonated with the whole SmartHome team as something we'd like to work on. We chose to target 12-15 year old girls because this audience showed the most need/desire for this type of communication. But the team also can see how a solution for this audience might serve a broader audience as well.
+
+Our next step is to design a way to "test" this hypothesis in the lowest-fidelity way possible. Stay tuned!
 
 #### Technical Exploration
 * Ongoing NFC exploration, using both Arduino and the ESP8266. See [this short demo video](https://www.youtube.com/watch?v=iv6C6X9rTFs) Details will be posted in the [[NFC]] page. 

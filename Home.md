@@ -4,6 +4,10 @@ This page is a chronological history of our progress. We'll create more pages as
 
 ### Week of Apr 18, 2016
 
+This week we've begun to design our next round of research, using a much more specific and focussed hypothesis. We are investigating the use of the Particle "Photo" and "Internet Button" products as a quick start way to get a tactile, connected device into study participants hands. 
+
+### Week of Apr 18, 2016
+
 This week the UX+Product teams met in Portland to meet each other, learn new things, and refine the hypothesis of each train. *Note: because we were in Portland, we put our work to document the user research findings on hold until next week.*
 
 #### Updating Our Hypothesis

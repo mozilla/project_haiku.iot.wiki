@@ -1,5 +1,9 @@
 The goal of the exploration is to better understand the opportunities and the important parameters involved such as range, power requirements and understanding respective technology implementation well enough to prototype with and contribute to our background research.
 
+# Particle
+
+We're collecting notes on the Particle family of dev boards and their use as applies to our project on the [[Particle]] page. 
+
 # NFC
 
 We're collecting notes on NFC technology and its implementation as applies to our project on the [[NFC]] page. 

@@ -2,9 +2,9 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
-### Week of Apr 18, 2016
+### Week of Apr 25, 2016
 
-This week we've begun to design our next round of research, using a much more specific and focussed hypothesis. We are investigating the use of the Particle "Photo" and "Internet Button" products as a quick start way to get a tactile, connected device into study participants hands. 
+This week we've begun to design our next round of research, using a much more specific and focussed hypothesis. We are investigating the use of the Particle "Photon" and "Internet Button" products as a quick start way to get a tactile, connected device into study participants hands. 
 
 ### Week of Apr 18, 2016
 

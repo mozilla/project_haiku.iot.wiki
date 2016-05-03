@@ -25,7 +25,8 @@ Our new hypothesis is based on our recent user research study. In the study we o
 Our next step is to design a way to "test" this hypothesis in the lowest-fidelity way possible. Stay tuned!
 
 #### Technical Exploration
-* Ongoing NFC exploration, using both Arduino and the ESP8266. See [this short demo video](https://www.youtube.com/watch?v=iv6C6X9rTFs) Details will be posted in the [[NFC]] page. 
+* Ongoing NFC exploration, using both Arduino and the ESP8266. See [this short demo video](https://www.youtube.com/watch?v=iv6C6X9rTFs) Details will be posted in the [[NFC]] page.
+* Explore [[Bluetooth]] as communicate mode using BlueFruit LE SPI and HC-05 bluetooth modules for our project needs.
 
 ***
 ### Week of Apr 12, 2016

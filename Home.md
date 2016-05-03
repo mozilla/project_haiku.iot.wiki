@@ -4,8 +4,13 @@ This page is a chronological history of our progress. We'll create more pages as
 
 ### Week of Apr 25, 2016
 
-This week we've begun to design our next round of research, using a much more specific and focussed hypothesis. We are investigating the use of the Particle "Photon" and "Internet Button" products as a quick start way to get a tactile, connected device into study participants hands. 
+A lot happened this week!
+* We started to [design our next round of research](https://docs.google.com/document/d/12pSCJyFMqwM1lw5yeYd6EKFzL3ok1fFpHwLa-3TQxCY), using a much more [specific and focused hypothesis](https://drive.google.com/open?id=1v1PRYC6IbkbMk_QroFYhu9DgfvxmmvdbBNOFAeM5oyQ). 
+* We're developing a functional research prototype to share with a small group of 12-15 year-old girls. We're investigating the use of the Particle "Photon" and "Internet Button" products as a quick start way to get a tactile, connected device into study participants hands. [More details here](https://docs.google.com/document/d/1Q9D9HLa9uvqtIKe85P8cVGboAAWnQUpwu_w_0jq-fpU).
+* We checked in with the PIB (Product Innovation Board) on Friday the 29th. They were keen on our progress and our upcoming research plans. [Here's the document we shared with the PIB](https://docs.google.com/presentation/d/14WFC-ziHbdrlpDgrRAbB-1uibCdzuZaKjh2q9EBlc7I). 
+* We finalized our [Research Findings from our first user study](https://docs.google.com/presentation/d/1i0ocmaQBrk4G4VfcGoYP7hJDql8QVrfSd7_l6-hqvd8). 
 
+***
 ### Week of Apr 18, 2016
 
 This week the UX+Product teams met in Portland to meet each other, learn new things, and refine the hypothesis of each train. *Note: because we were in Portland, we put our work to document the user research findings on hold until next week.*

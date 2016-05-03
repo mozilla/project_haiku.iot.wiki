@@ -12,4 +12,10 @@ We're collecting notes on NFC technology and its implementation as applies to ou
 
 We're collecting notes on using the ESP8266 for our project on the [[ESP8266]] page
 
+#Bluetooth
+
+We're collecting notes on using the BlueFruit LE SPI and HC-05 bluetooth modules for our project needs on the  [[Bluetooth]] page
+
+
+
 

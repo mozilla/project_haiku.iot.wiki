@@ -2,6 +2,14 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of May 2, 2016
+
+This week we are heads-down preparing for our next round of user research, as well as planning how we'll use our time together for the work week in London. On the tech side, we're prototyping the test device we'll hand to participants. 
+* We filed a [bunch of issues](https://github.com/mozilla/smarthome.iot/issues) and are collectively working down the list
+* Prototype code is showing up in our [repo](https://github.com/mozilla/smarthome.iot/tree/master/Prototype-UR2)
+* We've got a [quick status video](https://www.youtube.com/watch?v=nOt9LSd8KtQ) showing explorations on the hardware side, where we are starting to look at batter power and charging, and putting together all the components into a portable and hopefully robust enclosure
+* We've begun specifying the [LED animations](https://drive.google.com/drive/folders/0By5ZvBZQRgjReG9sN2ktTFhWdzg) we want to show
+
 ### Week of Apr 25, 2016
 
 A lot happened this week!

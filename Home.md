@@ -9,6 +9,10 @@ This week we are heads-down preparing for our next round of user research, as we
 * Prototype code is showing up in our [repo](https://github.com/mozilla/smarthome.iot/tree/master/Prototype-UR2)
 * We've got a [quick status video](https://www.youtube.com/watch?v=nOt9LSd8KtQ) showing explorations on the hardware side, where we are starting to look at batter power and charging, and putting together all the components into a portable and hopefully robust enclosure
 * We've begun specifying the [LED animations](https://drive.google.com/drive/folders/0By5ZvBZQRgjReG9sN2ktTFhWdzg) we want to show
+* Here's some photos of Sam "prototyping" the kind of enclosure we'll need to 3D print:
+  * [LED strip](https://drive.google.com/file/d/0By5ZvBZQRgjRbzVSWm9Na2wyZUU)
+  * [Enclosure test 1](https://drive.google.com/file/d/0By5ZvBZQRgjRdG5MX2libFV0Wkk)
+  * [Enclosure test 1 - closeup](https://drive.google.com/file/d/0By5ZvBZQRgjRMHVTWWEwNV9ycFU)
 
 ### Week of Apr 25, 2016
 

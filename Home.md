@@ -2,6 +2,18 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of May 9, 2016
+
+This week has been all about prototyping and preparing for our upcoming user research study
+ 
+* Working code now to facilitate Photon devices connecting to individual's Wifi networks using a soft access point
+* Devices can be paired so that clicks on one show up as light animations on the other. 
+* Click, double-click and long-click are implemented, with corresponding LED animations
+* Real-time logs of these interactions are available on Particle's dashboard, and are working on persisting and visualizing this data. 
+* Started modelling the enclosure for the prototype, false-start on the 3d printer which was DOA. A replacement is on the way and we can start printing and iterating through next week
+* Working with legal team on the details for our consent forms and compatibility of 3rd party service's privacy policies
+* Preparing for London and the all-hands video segment for this project
+
 ### Week of May 2, 2016
 
 This week we are heads-down preparing for our next round of user research, as well as planning how we'll use our time together for the work week in London. On the tech side, we're prototyping the test device we'll hand to participants. 

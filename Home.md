@@ -13,7 +13,11 @@ This week has been all about prototyping and preparing for our upcoming user res
 * Started modelling the enclosure for the prototype, false-start on the 3d printer which was DOA. A replacement is on the way and we can start printing and iterating through next week
 * Working with legal team on the details for our consent forms and compatibility of 3rd party service's privacy policies
 * Preparing for London and the all-hands video segment for this project
+* Some images
+  * [the team watching Katie and Liz use the prototypes for the 1st time](https://drive.google.com/open?id=0By5ZvBZQRgjReDJwSlpWcnh6WkU)
+  * [we customized the prototypes](https://drive.google.com/open?id=0By5ZvBZQRgjRN1ZKVWN6bXVSWlU)
 
+***
 ### Week of May 2, 2016
 
 This week we are heads-down preparing for our next round of user research, as well as planning how we'll use our time together for the work week in London. On the tech side, we're prototyping the test device we'll hand to participants. 
@@ -26,6 +30,7 @@ This week we are heads-down preparing for our next round of user research, as we
   * [Enclosure test 1](https://drive.google.com/file/d/0By5ZvBZQRgjRdG5MX2libFV0Wkk)
   * [Enclosure test 1 - closeup](https://drive.google.com/file/d/0By5ZvBZQRgjRMHVTWWEwNV9ycFU)
 
+***
 ### Week of Apr 25, 2016
 
 A lot happened this week!

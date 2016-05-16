@@ -2,6 +2,14 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+
+### Week of May 16, 2016
+
+This we're getting ready for our user research study! 
+
+We checked in with the board on Monday. [Slides here](https://docs.google.com/presentation/d/14jUhfshNRFxJRTEIZ7mfGk4ngZ7zE06Pv98s4z9gnQs)
+
+***
 ### Week of May 9, 2016
 
 This week has been all about prototyping and preparing for our upcoming user research study

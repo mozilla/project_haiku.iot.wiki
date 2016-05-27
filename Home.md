@@ -2,7 +2,12 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of May 23, 2016
+We launched our first live user research study! You can [read more details here](https://discourse.mozilla-community.org/t/live-user-study-5-days/8921/1) about the prototype devices and how we're conducting this study.
 
+We checked in with the board on Friday and received positive feedback. [Slides here.](https://docs.google.com/presentation/d/1SbLKGwnLUouIN0Ad7fm1kw7StgijmMqalODLBSZTT6k)
+
+***
 ### Week of May 16, 2016
 
 This week we're getting ready for our user research study! 
@@ -123,4 +128,3 @@ We're meeting in Portland next week (week of Apr 4) to analyze the research and 
 * Arduino IDE to program ESP8266s (WiFi) and RFDunio (over Bluetooth)
 * Apache Cordova and Android SDK: Used [Bluetooth Low Energy (BLE) Central plugin](https://github.com/don/cordova-plugin-ble-central) inside a sample Apache Cordov Android app to discover nearby bluetooth devices 
 * RFD77801 - [Simblee](https://www.simblee.com/) [Starter Kit](https://github.com/RFduino/RFduino), uses Simblee development environment. Not all code is open source, provides interface to easily create and control RFDuino using mobile apps
-

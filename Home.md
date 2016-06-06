@@ -1,6 +1,9 @@
-# Welcome to the smarthome.iot wiki!
+# Welcome to the project_haiku.iot wiki!
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
+
+### Week of Jun 6, 2016
+First of all, our project has changed its named from Project Smart Home to Project Haiku. During the following days we'll be replacing the references to the old name in the Wiki, GitHub... In June a blog post will be published communicating officially the change
 
 ### Week of May 23, 2016
 We launched our first live user research study! You can [read more details here](https://discourse.mozilla-community.org/t/live-user-study-5-days/8921/1) about the prototype devices and how we're conducting this study.

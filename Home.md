@@ -2,6 +2,10 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of July 4, 2016
+
+After a productive time at the London work week and vacation for much of the team, this week we are back to the analysis of the 2nd user research study. We're at work puling out the main findings and laying out the many options for where we go next. Meanwhile, we are exploring the technology options for smaller/wearable devices and different interaction models. 
+
 ### Week of Jun 6, 2016
 First of all, our project has changed its named from Project Smart Home to Project Haiku. During the following days we'll be replacing the references to the old name in the Wiki, GitHub... In June a blog post will be published communicating officially the change
 

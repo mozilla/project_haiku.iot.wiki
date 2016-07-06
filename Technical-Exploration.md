@@ -14,7 +14,7 @@ We're collecting notes on using the ESP8266 for our project on the [[ESP8266]] p
 
 #Bluetooth
 
-We're collecting notes on using the BlueFruit LE SPI and HC-05 bluetooth modules for our project needs on the  [[Bluetooth]] page
+We're returning to experiment more with Bluetooth LE as a way of meeting potential size/power requirements for some of the wearable ideas that have been floated. Our notes will land on the  [[Bluetooth]] page, adding to existing notes on using the BlueFruit LE SPI and HC-05 bluetooth modules.
 
 
 

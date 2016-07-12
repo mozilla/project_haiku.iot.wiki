@@ -4,7 +4,10 @@ This page is a chronological history of our progress. We'll create more pages as
 
 ### Week of July 4, 2016
 
-After a productive time at the London work week and vacation for much of the team, this week we are back to the analysis of the 2nd user research study. We're at work puling out the main findings and laying out the many options for where we go next. Meanwhile, we are exploring the technology options for smaller/wearable devices and different interaction models. 
+After a productive time at the London work week and vacation for much of the team, this week we are back to the analysis of the 2nd user research study. 
+* We've completed our [**Research Findings**](https://drive.google.com/open?id=1-tIWwk2JJbQpfM_j2fi5MVUfsfXHQGfN0z7nCqfAUdU) for our latest research study (UR #2). 
+* We've also [**made some decisions**](https://drive.google.com/open?id=10mtbBIhJ_553V6kNuGlbL9YDzsmNekvB7YkVhHPMbHQ) about what we'll be doing next. 
+* Meanwhile, we are exploring the technology options for smaller/wearable devices and different interaction models. 
 
 ### Week of Jun 6, 2016
 Our project has changed its named from Project Smart Home to Project Haiku. During the following days we'll be replacing the references to the old name in the Wiki, GitHub... In June a [blog post](https://connected.mozilla.org/2016/06/27/connected-devices-mozlondon/) will be published communicating officially the change

@@ -5,7 +5,7 @@ This page is a chronological history of our progress. We'll create more pages as
 ### Week of July 17, 2016
 A few of the team attended the Lean Startup training last week. Based on that, this week we 
 * Described [the product idea](https://drive.google.com/open?id=1dCmr76uBciy4NFHC2mbyw33ZElRigiVzZxvCOsa2SqU) we're moving forward with
-* Described [our assumptions about that product idea](https://drive.google.com/open?id=1_C8njNIUu5DohL0ZywxyDEvK88Da_I7oFGmXKSIw_Vo)
+* Described [our assumptions](https://drive.google.com/open?id=1_C8njNIUu5DohL0ZywxyDEvK88Da_I7oFGmXKSIw_Vo)  about that product idea
 * We've identified the most important ones to test first and are now thinking about the fastest way to test those assumptions.
 
 ***

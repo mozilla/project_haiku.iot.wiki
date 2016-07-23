@@ -2,16 +2,37 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
-### Week of July 4, 2016
+### Week of July 17, 2016
+A few of the team attended the Lean Startup training last week. Based on that, this week we 
+* Described [the product idea](https://drive.google.com/open?id=1dCmr76uBciy4NFHC2mbyw33ZElRigiVzZxvCOsa2SqU) we're moving forward with
+* Described [our assumptions about that product idea](https://drive.google.com/open?id=1_C8njNIUu5DohL0ZywxyDEvK88Da_I7oFGmXKSIw_Vo)
+* We've identified the most important ones to test first and are now thinking about the fastest way to test those assumptions.
 
+***
+### Week of July 11, 2016
+We checked in with the PIB on Friday ([slides here](https://drive.google.com/open?id=1a5rA-VPaTBmLCbTUFHSP9mTMqoWasEeSe_EDqlsphJg)). We've decided to focus more narrowly on improving communications between close friends by helping girls know the status and availability of their close friends.
+* Continue with the 12-15 year old girls.
+* Uncover other “desires to know information about my friends” that could be supported by an ambient device.
+* Focus on small group of close friends - about 5.
+
+***
+### Week of JuL 4, 2016
 After a productive time at the London work week and vacation for much of the team, this week we are back to the analysis of the 2nd user research study. 
 * We've completed our [**Research Findings**](https://drive.google.com/open?id=1-tIWwk2JJbQpfM_j2fi5MVUfsfXHQGfN0z7nCqfAUdU) for our latest research study (UR #2). 
 * We've also [**made some decisions**](https://drive.google.com/open?id=10mtbBIhJ_553V6kNuGlbL9YDzsmNekvB7YkVhHPMbHQ) about what we'll be doing next. 
 * Meanwhile, we are exploring the technology options for smaller/wearable devices and different interaction models. 
 
-### Week of Jun 6, 2016
-Our project has changed its named from Project Smart Home to Project Haiku. During the following days we'll be replacing the references to the old name in the Wiki, GitHub... In June a [blog post](https://connected.mozilla.org/2016/06/27/connected-devices-mozlondon/) will be published communicating officially the change
+***
+### Week of Jun 13, 2016
+This was our twice-yearly company-wide workweek - this time we met in London. Our team worked on a few things together and talked to lots of people about our project. We also checked in with the PIB ([slides here](https://docs.google.com/presentation/d/1ATZDq0sntmA0Y5cc2mmqB1z4B9WlqguJNWUtOvctCK4)). Our MVP was approved using the following criteria:
+* Clear problem statement / hypothesis
+* Minimum viable product (MVP) and user validation testing
 
+***
+### Week of Jun 6, 2016
+Our project has changed its named from Project Smart Home to Project Haiku. During the following days we'll be replacing the references to the old name in the Wiki, GitHub... The name change is announced in this [blog post](https://connected.mozilla.org/2016/06/27/connected-devices-mozlondon/).
+
+***
 ### Week of May 23, 2016
 We launched our first live user research study! You can [read more details here](https://discourse.mozilla-community.org/t/live-user-study-5-days/8921/1) about the prototype devices and how we're conducting this study.
 

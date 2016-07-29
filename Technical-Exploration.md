@@ -1,5 +1,13 @@
 The goal of the exploration is to better understand the opportunities and the important parameters involved such as range, power requirements and understanding respective technology implementation well enough to prototype with and contribute to our background research.
 
+# Status Service
+
+A simple RESTful API which provides a URL for the status/availability of friends as displayed on the device.
+
+# Bluetooth App
+
+A smartphone app to configure the device and provide the internet connectivity necessary to get data back and forth.
+
 # Particle
 
 We're collecting notes on the Particle family of dev boards and their use as applies to our project on the [[Particle]] page. 

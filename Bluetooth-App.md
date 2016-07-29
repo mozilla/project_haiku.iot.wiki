@@ -1,9 +1,10 @@
 ## The Problem
-Make a bluetooth application that can read from and write to a bluetooth device with LTE (such as a Fitbit, an Arduino board, etc.)
+Make a smart phone application that can read from and write to a bluetooth device with BLE (such as a Fitbit, an Arduino board, etc.)
 
 ## Solution Options
 * Native applications (Android/iOS)
 * Phonegap/Cordova application (Web-based, with libraries that allow access to special features on-device)
+* Web Bluetooth API (Currently only experimental Chrome support)
 
 ## Solution Exploration
 * Worked through tutorial on iOS and general bluetooth functionality: https://www.raywenderlich.com/52080/introduction-core-bluetooth-building-heart-rate-monitor

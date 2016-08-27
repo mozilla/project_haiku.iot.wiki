@@ -2,12 +2,30 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of Aug 01, 2016
+Our current product idea assumes the girls have a limited set of "most important" people they want to know about. A large number of "most important" people would have a big impact on the design of the bracelet, as well as how we designed the software. So we needed to test this assumption as quickly as possible.
+
+We've also been thinking about the possibility of "auto-replies," so that if a friend sent a "need attention now" message, you could respond with a 1-button press on the device to say "Sorry, I'm busy." So we used the same survey to ask the girls some questions about that.
+
+Last week we conducted a short survey with the girls. The findings are in our [read-only update to the PIB](https://drive.google.com/open?id=1-tTvdmGdqkWR0dZI7gteKf5mLE-QBkjSlgX7J11O5ys). Summary below:
+
+**How many people will the device support?**  5  +  Me
+
+**Auto-replies**
+
+The girls submitted many ways of saying the same "auto-reply." So we've generalized to the following 3 options: 
+* Indefinite/Long-term: _Can’t talk_
+* Short-term: _Get back to you later_
+* Acknowledgement/Sentiment: _Rainbows_
+
+***
 ### Week of July 25, 2016
 We've been fleshing out and refining the MVP product and features using the insights gained from the exercise to document our assumptions. We're moving forward to test [Idea 1](https://docs.google.com/document/d/1dCmr76uBciy4NFHC2mbyw33ZElRigiVzZxvCOsa2SqU/edit?usp=sharing)
 * We formalized the ad-hoc tech meetings we've been having and are now doing 2 standup-style meetings each week. Notes and status are recorded in the [Haiku Engineering Standup doc](https://docs.google.com/document/d/1u9s64tI0d1iouR7P1NfgIKS_j37KBnNeFjc770pWutE/edit?usp=sharing)
 * Work has been on-going on the Bluetooth app and device, to send data from the device to the app, and get data from the app to the device. 
 * We're developing a simple [Status Service](https://github.com/mozilla/project_haiku.iot/tree/master/status-server) and test (HTML) client as a way to visualize some of the product interactions and iterate quickly. Sam recorded a [short walkthrough on Vidyo](http://bit.ly/2agBwC1) (requires Flash)
  
+***
 ### Week of July 17, 2016
 A few of the team attended the Lean Startup training last week. Based on that, this week we 
 * Described [the product idea](https://drive.google.com/open?id=1dCmr76uBciy4NFHC2mbyw33ZElRigiVzZxvCOsa2SqU) we're moving forward with

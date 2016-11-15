@@ -17,3 +17,7 @@ pcm.!default {
 
 5. To play and set sound card using command line use
 mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 
+
+Useful links:
+* https://hifiduino.wordpress.com/2014/03/27/beaglebone-black-navigating-the-audio-maze/
+

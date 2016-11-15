@@ -10,7 +10,8 @@ Steps to install Debian and start BBB off micro sdcard using mac
 
 5. When it boots, the Beaglebone Black should bring up a sshd server. SSH to your server e.g. ssh 192.168.7.2 -l root. If your device is plugged into your mac via usb cable, you can see IP address under network preferences. Open http://192.168.7.2 to read on how to connect using cloud9 IDE.    
 Note: If you have previoulsy booted your BBB off emmc and ssh into it, booting off microsdcard and trying ssh might give you error 'offending key to ssh into system'. To remove the offending ssh key use:     
-perl -pi -e 's/\Q$_// if ($. == 8);' ~/.ssh/known_hosts    where 8 is the id for which the offending key is logged in the error e.g Offending key in ~/.ssh/known_hosts: 8    
+perl -pi -e 's/\Q$_// if ($. == 8);' ~/.ssh/known_hosts    
+where 8 is the id for which the offending key is logged in the error e.g Offending key in ~/.ssh/known_hosts: 8    
 6. To configure WiFi follow steps https://learn.adafruit.com/setting-up-wifi-with-beaglebone-black/overview. 
 
 Useful links    

@@ -7,7 +7,7 @@ sudo apt-get install mplayer
 
 2. With sound card plugged in, aplay -l should show sound cards available with the BBB
 
-3. To configure alsa to use USB sound card as playback by default, create /etc/asound.conf with below values
+3. To configure alsa to use USB sound card as playback by default, create /etc/asound.conf with below values (assuming USB sound card is showing as card 1 in aplay -l)
 pcm.!default {
 	type hw
 	card 1

@@ -1,6 +1,6 @@
 Steps to install Debian and start BBB off micro sdcard using mac
 
-1. Download latest Debian image on your mac http://beagleboard.org/latest-images/ under Jessie for BeagleBone via microSD card. I downloaded bone-debian-8.4-lxqt-4gb-armhf-2016-05-13-4gb.img.xz which was latest.
+1. Download latest Debian firmware image on your mac http://beagleboard.org/latest-images/ under Jessie for BeagleBone via microSD card. I downloaded bone-debian-8.4-lxqt-4gb-armhf-2016-05-13-4gb.img.xz which was latest.
 
 2. On mac, download UnArchiver utility from app store https://itunes.apple.com/us/app/the-unarchiver/id425424353?mt=12 to unarchive the downloaded image
 

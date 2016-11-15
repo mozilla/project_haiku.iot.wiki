@@ -19,7 +19,7 @@ pcm.!default {
 mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 
 
 
-Using I2S DAC + Amp as audio out    
+Using [I2S DAC + Amp](https://www.adafruit.com/product/3006) as audio out    
 
 1.  By default HDMI port shows up as default audio play back. To enable I2S output , disable HDMI by uncommenting below entry in /boot/unEnv.txt    
 dtb=am335x-boneblack-emmc-overlay.dtb

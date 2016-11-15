@@ -20,6 +20,7 @@ where 8 is the id for which the offending key is logged in the error e.g Offendi
 Useful links    
 * Install OS on BBB -
 http://thethingsystem.com/dev/Bootstrapping-the-BeagleBone-Black-with-Debian.html
+
 https://learn.adafruit.com/beaglebone-black-installing-operating-systems/overview    
 * BBB pinout - http://beagleboard.org/support/bone101    
 * Expanding File System partition on microSD card

@@ -15,4 +15,5 @@ pcm.!default {
 
 4. To play mp3 file , use mplayer -ao alsa -volume 4 test-2.mp3
 
-5. To play and set sound card using command line use     mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 
+5. To play and set sound card using command line use
+mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 

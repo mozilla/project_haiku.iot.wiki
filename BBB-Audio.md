@@ -1,0 +1,18 @@
+Record and playback Audio with BBB using [USB Sound adpater](https://www.amazon.com/gp/product/B001MSS6CS/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
+
+1. Connect to Wifi via Wifi adapter or Ethernet to download below audio software using commands
+sudo apt-get update
+sudo apt-get install alsa-utils
+sudo apt-get install mplayer
+
+2. With sound card plugged in, aplay -l should show sound cards available with the BBB
+
+3. To configure alsa to use USB sound card as playback by default, create /etc/asound.conf with below values
+pcm.!default {
+	type hw
+	card 1
+}
+
+4. To play mp3 file , use mplayer -ao alsa -volume 4 test-2.mp3
+
+5. To play and set sound card using command line use mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 

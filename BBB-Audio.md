@@ -13,6 +13,11 @@ pcm.!default {
 	card 1
 }
 
+4. To play mp3 file , use mplayer -ao alsa -volume 4 test-2.mp3
+
+5. To play and set sound card using command line use
+mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 
+
 
 Using I2S DAC + Amp as audio out    
 
@@ -20,12 +25,6 @@ Using I2S DAC + Amp as audio out
 dtb=am335x-boneblack-emmc-overlay.dtb
 
 2. On reboot , aplay -l should display no sound card
-
-
-4. To play mp3 file , use mplayer -ao alsa -volume 4 test-2.mp3
-
-5. To play and set sound card using command line use
-mplayer -ao alsa:device=hw=1.0 -af volume=4 test-2.mp3 
 
 Useful links:
 * https://hifiduino.wordpress.com/2014/03/27/beaglebone-black-navigating-the-audio-maze/

@@ -12,15 +12,14 @@ Steps to install Debian and start BBB off micro sdcard using mac
 Note: If you have previoulsy booted your BBB off emmc and ssh into it, booting off microsdcard and trying ssh might give you error 'offending key to ssh into system'. To remove the offending ssh key use:     
 perl -pi -e 's/\Q$_// if ($. == 8);' ~/.ssh/known_hosts    
 where 8 is the id for which the offending key is logged in the error e.g Offending key in ~/.ssh/known_hosts: 8    
-6. To configure WiFi follow steps https://learn.adafruit.com/setting-up-wifi-with-beaglebone-black/overview. 
+6. To configure WiFi follow steps https://learn.adafruit.com/setting-up-wifi-with-beaglebone-black/overview.    
+7. By default the microSD image is only about 4GB in size, to fully expand the partition to the full size of your microSD card, follow steps under 'Expanding File System Partition On A microSD' http://elinux.org/Beagleboard:BeagleBoneBlack_Debian
 
 Useful links    
 * Install OS on BBB -
 http://thethingsystem.com/dev/Bootstrapping-the-BeagleBone-Black-with-Debian.html    
 https://learn.adafruit.com/beaglebone-black-installing-operating-systems/overview    
 * BBB pinout - http://beagleboard.org/support/bone101    
-* Expanding File System partition on microSD card
-http://elinux.org/Beagleboard:Expanding_File_System_Partition_On_A_microSD
 
 
 

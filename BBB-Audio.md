@@ -1,9 +1,9 @@
 Record and playback Audio with BBB using [USB Sound adpater](https://www.amazon.com/gp/product/B001MSS6CS/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
 
 1. Connect to Wifi via Wifi adapter or Ethernet to download below audio software using commands
-sudo apt-get update
-sudo apt-get install alsa-utils
-sudo apt-get install mplayer
+sudo apt-get update    
+sudo apt-get install alsa-utils    
+sudo apt-get install mplayer    
 
 2. With sound card plugged in, aplay -l should show sound cards available with the BBB
 

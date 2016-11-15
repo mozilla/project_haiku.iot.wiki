@@ -13,6 +13,15 @@ pcm.!default {
 	card 1
 }
 
+
+Using I2S DAC + Amp as audio out    
+
+1.  By default HDMI port shows up as default audio play back. To enable I2S output , disable HDMI by uncommenting below entry in /boot/unEnv.txt    
+dtb=am335x-boneblack-emmc-overlay.dtb
+
+2. On reboot , aplay -l should display no sound card
+
+
 4. To play mp3 file , use mplayer -ao alsa -volume 4 test-2.mp3
 
 5. To play and set sound card using command line use

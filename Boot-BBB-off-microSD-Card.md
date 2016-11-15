@@ -17,12 +17,12 @@ where 8 is the id for which the offending key is logged in the error e.g Offendi
 
 6. To configure WiFi follow steps https://learn.adafruit.com/setting-up-wifi-with-beaglebone-black/overview. 
 
-Useful links
-Install OS on BBB -
+Useful links    
+* Install OS on BBB -
 http://thethingsystem.com/dev/Bootstrapping-the-BeagleBone-Black-with-Debian.html
-https://learn.adafruit.com/beaglebone-black-installing-operating-systems/overview
-BBB pinout - http://beagleboard.org/support/bone101
-Expanding File System partition on microSD card
+https://learn.adafruit.com/beaglebone-black-installing-operating-systems/overview    
+* BBB pinout - http://beagleboard.org/support/bone101    
+* Expanding File System partition on microSD card
 http://elinux.org/Beagleboard:Expanding_File_System_Partition_On_A_microSD
 
 

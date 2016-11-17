@@ -5,7 +5,7 @@ sudo apt-get update
 sudo apt-get install alsa-utils    
 sudo apt-get install mplayer    
 
-2. With sound card plugged in, aplay -l should show sound cards available with the BBB. You will need a [USB hub](https://www.amazon.com/gp/product/B0123U1418/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) to have both Wifi and Sound Card adapter plugged into BBB.
+2. With sound card plugged in, aplay -l should show sound cards available with the BBB. You will need a [USB hub](https://www.amazon.com/gp/product/B0123U1418/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) to have both Wifi and USB Sound adapter plugged into BBB.
 
 3. To configure alsa to use USB sound card as playback by default, create /etc/asound.conf with below values (assuming USB sound card is showing as card 1 in aplay -l)    
 pcm.!default {

@@ -1,0 +1,19 @@
+### UR2 Buzzy Pixel prototype
+https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2
+
+### Connect a wearable to mobile app over bluetooth. 
+
+#### Cordova App that uses Haiku Status API service
+https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/PhoneGap/BLE-Buzzy-Pixel
+
+#### BLE Wearable Device
+https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Arduino/BLE-Buzzy-Pixel
+
+
+### Connect BeagleBone to WiFi using BLE
+https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBLEService
+
+
+### Connect BBB over WebRTC data channel via a signalling server - Link to wiki -TBD
+
+

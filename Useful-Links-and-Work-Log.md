@@ -20,6 +20,8 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/
 
 Data visualizations for Haiku studies/experiments
 
+https://github.com/mozilla/project_haiku_dataviz.iot
+
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/dataviz
 
 ### Connect BeagleBone to WiFi using BLE

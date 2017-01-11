@@ -1,7 +1,9 @@
 ### UR#2 Buzzy Pixel prototype
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2
 
-### UR#4 HTML prototype set up on Heroku 
+### UR#4 HTML prototype set up on Heroku
+Web app that connects 3 to 5 team members
+
 https://haiku-status-api.herokuapp.com/
 
 ### UR#7 Connect a BLE Wearable to mobile app over bluetooth. 

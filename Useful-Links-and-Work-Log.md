@@ -9,6 +9,9 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Phon
 #### _BLE Wearable Device_
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Arduino/BLE-Buzzy-Pixel
 
+#### _Haiku Status API Service_
+https://github.com/mozilla/project_haiku_status_api.iot
+
 ### UR#9 Lo-Fi Prototype using FxOS 2.5 on Z3C
 System App updated to show single screen that let user make a call and leave voice mail and sends three emojis to paired Z3C device
 

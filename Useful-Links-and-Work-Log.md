@@ -1,4 +1,4 @@
-### UR2 Buzzy Pixel prototype
+### UR#2 Buzzy Pixel prototype
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2
 
 ### Connect a wearable to mobile app over bluetooth. 

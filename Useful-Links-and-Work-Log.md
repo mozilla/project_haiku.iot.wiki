@@ -9,6 +9,9 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Phon
 #### _BLE Wearable Device_
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Arduino/BLE-Buzzy-Pixel
 
+### UR#9 Lo-Fi Prototype using FxOS on Z3C
+System App updated to show single scrennthat let user make a call and leave voice mail and sends three emojis to paired Z3C device 
+https://github.com/sfoster/gaia/tree/haiku-experiment-9
 
 ### Connect BeagleBone to WiFi using BLE
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBLEService

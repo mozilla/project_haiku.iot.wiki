@@ -18,6 +18,9 @@ Scripts to scrape data
 
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/data-script
 
+Data visualizations for Haiku studies/experiments
+
+https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/dataviz
 
 ### Connect BeagleBone to WiFi using BLE
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBLEService

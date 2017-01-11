@@ -6,6 +6,8 @@ Web app that connects 3 to 5 team members
 
 https://haiku-status-api.herokuapp.com/
 
+Link to code?
+
 ### UR#7 Connect a BLE Wearable to mobile app over bluetooth. 
 
 #### _Cordova App that uses Haiku Status API service_

@@ -20,15 +20,15 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Ardu
 https://github.com/mozilla/project_haiku_status_api.iot
 
 ### UR#9 Lo-Fi Prototype using FxOS 2.5 on Z3C
-System App updated to show single screen that let user make a call and leave voice mail and sends three emojis to paired Z3C device
+_System App updated to show single screen that let user make a call and leave voice mail and sends three emojis to paired Z3C device_
 
 https://github.com/sfoster/gaia/tree/haiku-experiment-9
 
-Scripts to scrape data
+_Scripts to scrape data_
 
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/data-script
 
-Data visualizations for Haiku studies/experiments
+_Data visualizations for Haiku studies/experiments_
 
 https://github.com/mozilla/project_haiku_dataviz.iot
 

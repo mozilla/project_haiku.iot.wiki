@@ -14,6 +14,11 @@ System App updated to show single screen that let user make a call and leave voi
 
 https://github.com/sfoster/gaia/tree/haiku-experiment-9
 
+Scripts to scrape data
+
+https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/experiment-9/data-script
+
+
 ### Connect BeagleBone to WiFi using BLE
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBLEService
 

@@ -2,6 +2,9 @@
 
 This page is a chronological history of our progress. We'll create more pages as we need them.
 
+### Week of Jan 9, 2017
+Since August we have pivoted and our product concept focused on connecting grandparents and grandchildren and progress was followed on [CD Project Haiku Wiki](https://wiki.mozilla.org/Connected_Devices/Projects/Project_Haiku).  The current status of the project due to resource constraints is **On Hold**. We are archiving and keeping  [log of the work here] (https://github.com/mozilla/project_haiku.iot/wiki/Useful-Links-and-Work-Log).
+
 ### Week of Aug 01, 2016
 Our current product idea assumes the girls have a limited set of "most important" people they want to know about. A large number of "most important" people would have a big impact on the design of the bracelet, as well as how we designed the software. So we needed to test this assumption as quickly as possible.
 

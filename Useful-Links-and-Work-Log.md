@@ -14,6 +14,6 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Ardu
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBLEService
 
 
-### Connect BBB over WebRTC data channel via a signalling server - Link to wiki -TBD
+### Connect BeagleBone over WebRTC data channel via a signalling server - link to wiki -TBD
 
 

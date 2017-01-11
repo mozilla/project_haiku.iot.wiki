@@ -6,7 +6,7 @@ Web app that connects 3 to 5 team members
 
 https://haiku-status-api.herokuapp.com/
 
-Link to code?
+https://github.com/mozilla/project_haiku_status_api.iot/tree/master/src/public
 
 ### UR#7 Connect a BLE Wearable to mobile app over bluetooth. 
 

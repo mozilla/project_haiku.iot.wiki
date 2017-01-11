@@ -1,7 +1,7 @@
 ### UR#2 Buzzy Pixel prototype
 https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2
 
-### Connect a BLE Wearable to mobile app over bluetooth. 
+### UR#7 Connect a BLE Wearable to mobile app over bluetooth. 
 
 #### _Cordova App that uses Haiku Status API service_
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/PhoneGap/BLE-Buzzy-Pixel

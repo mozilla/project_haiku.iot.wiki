@@ -3,10 +3,10 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2
 
 ### Connect a wearable to mobile app over bluetooth. 
 
-#### Cordova App that uses Haiku Status API service
+#### _Cordova App that uses Haiku Status API service_
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/PhoneGap/BLE-Buzzy-Pixel
 
-#### BLE Wearable Device
+#### _BLE Wearable Device_
 https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Arduino/BLE-Buzzy-Pixel
 
 

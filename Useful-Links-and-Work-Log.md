@@ -44,7 +44,7 @@ Proof of concept, using node.js-based webRTC client and remote signaling server:
 ### WebRTC test client
 https://github.com/sfoster/webrtc-datachannel-test
 
-Link to wiki page/blog on setup, per-requisites on how to use WebRTC outside the browser on BeagleBone - TBD
+Link to wiki page/blog on setup, per-requisites on how to use WebRTC outside the browser on BeagleBone/RPi - TBD
 
 ### 3D Model Source Files
 

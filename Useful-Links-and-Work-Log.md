@@ -44,6 +44,8 @@ Proof of concept, using node.js-based webRTC client and remote signaling server:
 ### WebRTC test client
 https://github.com/sfoster/webrtc-datachannel-test
 
+Link to wiki page/blog on setup, per-requisites on how to use WebRTC outside the browser on BeagleBone - TBD
+
 ### 3D Model Source Files
 
 * OpenSCAD files for the Sony z3c enclosures (experiment #9) are available at https://github.com/sfoster/project_haiku_3d.iot

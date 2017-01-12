@@ -41,5 +41,6 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBL
 ### Connect BeagleBone over WebRTC data channel via a signalling server
 Proof of concept, using node.js-based webRTC client and remote signaling server: https://github.com/mozilla/project_haiku_webrtc_signaling.iot
 
+Node client - https://github.com/sfoster/webrtc-datachannel-test
 
 

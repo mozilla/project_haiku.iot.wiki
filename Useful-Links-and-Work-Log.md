@@ -41,6 +41,15 @@ https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/ConnectWiFiBL
 ### Connect BeagleBone over WebRTC data channel via a signalling server
 Proof of concept, using node.js-based webRTC client and remote signaling server: https://github.com/mozilla/project_haiku_webrtc_signaling.iot
 
-Node client - https://github.com/sfoster/webrtc-datachannel-test
+### WebRTC test client
+https://github.com/sfoster/webrtc-datachannel-test
+
+### 3D Model Source Files
+
+* OpenSCAD files for the Sony z3c enclosures (experiment #9) are available at https://github.com/sfoster/project_haiku_3d.iot
+* OpenSCAD files for the Particle Photon "Clicky Button" enclosure used in experiment #2 are available at: https://github.com/mozilla/project_haiku.iot/tree/master/Prototype/UR2/assets/3d
+
+
+
 
 
